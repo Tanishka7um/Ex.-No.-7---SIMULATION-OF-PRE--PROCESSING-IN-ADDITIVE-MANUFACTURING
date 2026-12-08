@@ -1,4 +1,4 @@
-<img width="1043" height="517" alt="Screenshot 2026-12-08 140547" src="https://github.com/user-attachments/assets/ab108f84-317d-4fcf-aa0f-f447d7451116" /><img width="1035" height="521" alt="Screenshot 2026-12-08 140509" src="https://github.com/user-attachments/assets/cb6b932c-b25a-44a7-8298-224f0bef5bc3" /># Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
+# Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
 ### DATE: 
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
