@@ -50,7 +50,6 @@
 <img width="1035" height="521" alt="Screenshot 2026-12-08 140509" src="https://github.com/user-attachments/assets/231a4b3a-053b-4240-8d5d-e3c966428246" />
 <img width="1037" height="522" alt="Screenshot 2026-12-08 140522" src="https://github.com/user-attachments/assets/5e1df54d-027d-43b1-ac4b-8f5a855d172f" />
 <img width="1042" height="521" alt="Screenshot 2026-12-08 140533" src="https://github.com/user-attachments/assets/ffa62534-fe26-4915-80f3-78085a4758c2" />
-<img width="1043" height="517" alt="Screenshot 2026-12-08 140547" src="https://github.com/user-attachments/assets/33052e79-ae05-4388-b8af-b3fe19d34c6e" />
 
 ### Name: TANISHKA U.M
 ### Register Number:26018790
